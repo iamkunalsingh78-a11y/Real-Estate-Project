@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#020617"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <!-- 3D Isometric Cube / Luxury Villa Silhouette -->
+  <path d="M256 64 L430 164 L430 348 L256 448 L82 348 L82 164 Z" fill="#0f172a" stroke="url(#grad)" stroke-width="8"/>
+  <path d="M256 64 L430 164 L256 264 L82 164 Z" fill="#1e293b"/>
+  <path d="M82 164 L256 264 L256 448 L82 348 Z" fill="#0f172a"/>
+  <path d="M430 164 L256 264 L256 448 L430 348 Z" fill="#1e3a8a"/>
+  <!-- Villa Windows / Glowing core -->
+  <polygon points="256,180 370,245 256,310 142,245" fill="url(#grad)" opacity="0.85"/>
+  <circle cx="256" cy="245" r="32" fill="url(#goldGrad)"/>
+</svg>
